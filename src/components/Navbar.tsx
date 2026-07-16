@@ -2,7 +2,7 @@ import { Link, useLocation } from "react-router-dom";
 import { House, Pencil, Heart, User, Settings, MessageSquare } from "lucide-react";
 import { useUser } from "../context/UserContext";
 
-export function useNavItems() {
+function useNavItems() {
     const { user } = useUser();
 
     return [
